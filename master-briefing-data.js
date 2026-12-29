@@ -15,11 +15,65 @@
  * Nothing is scraped live and no article text is copied — briefings are
  * written in TitanCore's own words.
  *
- * Latest morning pass: November 20, 2026 — the four briefings dated
- * 2026-11-20 at the top of the array. New entries go at the TOP of the
+ * Latest morning pass: December 29, 2026 — the three briefings dated
+ * 2026-12-29 at the top of the array. New entries go at the TOP of the
  * array (newest first); older briefings stay below as the archive.
  */
 window.TITANCORE_MASTER_BRIEFING = [
+  {
+    id: "markets-close-2026-12-29",
+    dateISO: "2026-12-29",
+    dateLabel: "December 29, 2026",
+    desk: "Markets",
+    headline: "Stocks slip in the first session after Christmas as Cuba strikes and chip curbs weigh on tech",
+    paragraphs: [
+      "U.S. stocks closed a little lower on Monday, December 28, 2026, in the first trading session after the Christmas holiday. The S&P 500 fell 11.96 points, or 0.16 percent, to 7,418.97. The Nasdaq Composite fell 96.52 points, or 0.38 percent, to 25,090.63, and the Dow Jones Industrial Average fell 57.23 points, or 0.11 percent, to 50,481.92. The Nasdaq had been down 1.2 percent early in the day, so all three indexes finished well off their morning lows.",
+      "Two weekend developments set the tone. The United States launched strikes on Cuba's drone and missile program, destroying a military facility and a naval shipyard in the Port of Havana, and Cuba responded by severing its remaining diplomatic ties with the U.S. and ordering American diplomats out. Travel shares took the clearest hit: Norwegian Cruise Line Holdings dropped 3.0 percent, Royal Caribbean Group slid 2.3 percent and Carnival lost 1.9 percent. Technology shares were the other main weight — Meta fell 1.1 percent, Alphabet 0.9 percent, Oracle 1.9 percent, Netflix 1.5 percent and Tesla 1.95 percent — while chip stocks were mixed: Micron slid 1.8 percent, Nvidia closed flat, AMD gained 0.6 percent, and the Philadelphia Semiconductor Index recovered to finish up 0.84 percent as traders weighed new U.S. curbs on Chinese access to advanced chips, set to take effect Friday.",
+      "What it means in plain words: a holiday-week session moved by headlines, not by a change in the wider picture. Indexes fell only slightly, retail and staples names rose — Dollar Tree up 4.3 percent, Target up 2.7 percent, Best Buy up 2.5 percent — and the week's main scheduled event is still ahead: the Federal Reserve publishes the minutes of its December 8-9 meeting, at which it raised its benchmark rate, on Wednesday, December 30 at 2:00 p.m. ET. Thursday is the last trading day of 2026, and markets are closed Friday for New Year's Day. TitanCore reads Monday the way it reads every headline day: note it, do not chase it."
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+      alt: "Market charts and figures on a screen",
+      credit: "Photo: Unsplash"
+    },
+    source: "Associated Press market coverage, December 28, 2026; First Feed News closing-bell report, December 28, 2026"
+  },
+  {
+    id: "real-estate-rates-year-end-2026-12-29",
+    dateISO: "2026-12-29",
+    dateLabel: "December 29, 2026",
+    desk: "Real Estate",
+    headline: "Mortgage rates end 2026 at 7.21 percent, and Orlando supply sits at seven months",
+    paragraphs: [
+      "There is no year-end gift in the mortgage market, and no fresher number coming this side of New Year's Eve. Freddie Mac's Primary Mortgage Market Survey puts the average 30-year fixed rate at 7.21 percent as of December 24, 2026, up from 7.15 percent the week before; the 15-year fixed averaged 6.59 percent. A year ago the 30-year average stood at 6.18 percent, so this Christmas's buyer pays roughly a full percentage point more than last Christmas's buyer for the same loan. Freddie Mac's next survey is due Thursday, December 31.",
+      "In Greater Orlando, the latest association figures — November 2026, from the Orlando Regional REALTOR® Association — put the median sold price at $395,737, with 13,181 homes for sale, the most at any point in 2026, and supply at 7 months, past the six-month mark the association calls balanced. Homes sold in an average of 60 days, and 1,871 homes closed in November. Statewide, Florida Realtors reported 15,773 single-family sales in November, down 10.8 percent from a year earlier, at a median of $416,185, up 1.5 percent.",
+      "What it means in plain words: price and rate still have to be read together. Orlando prices are a little lower than a year ago and choice is the widest it has been all year, but the payment on any purchase is set by a 7.21 percent rate, not by last year's 6.18 percent. For the companies in this group that work in housing, that is the working fact of the winter: deals are there for buyers and investors who run the math at today's rate, and fairly priced homes are still moving."
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=80",
+      alt: "A set of house keys beside a signed contract",
+      credit: "Photo: Unsplash"
+    },
+    source: "Freddie Mac Primary Mortgage Market Survey, December 24, 2026; Orlando Regional REALTOR® Association (ORRA) housing report, November 2026; Florida Realtors housing data, November 2026, released December 16, 2026"
+  },
+  {
+    id: "credit-business-lending-2026-12-29",
+    dateISO: "2026-12-29",
+    dateLabel: "December 29, 2026",
+    desk: "Credit & Business",
+    headline: "Small-business lending slips at the SBA, and banks say financials are the top reason for a no",
+    paragraphs: [
+      "Small businesses received 62,205 loans totalling $39.5 billion through the U.S. Small Business Administration's 7(a) and 504 programs in the fiscal year ended October 31, 2026, and an independent analysis by Lumos, an SBA analytics platform, found that loans under $500,000 fell 38 percent. That is a step down from fiscal 2025, which set a record with 84,400 loans under the same two programs valued at $44.8 billion. The SBA attributed part of the decrease to a 43-day federal shutdown that halted lending.",
+      "The bank side tells the same story in a different voice. The Federal Reserve Bank of Kansas City's Small Business Lending Survey for the third quarter of 2026, released December 17, covered 145 banks reporting more than $73 billion in small business loans. On net, about 16 percent reported tightening credit standards, application approval rates fell by 2 percentage points at large and midsized banks, and about 66 percent of respondents said borrower financials were the most common reason for denying a loan — ahead of credit history and collateral. Lending itself did not stop: new small business loans rose 5.3 percent from the second quarter.",
+      "What it means in plain words: the door is open, and the file decides. Smaller requests are facing the sharpest pullback, standards are tighter, and the single most common reason for a refusal is the one an owner controls most directly — clean, current, reconciled financials. That is preparation work, not a promise: lenders and agencies make their own decisions on each application, and no readiness review guarantees an approval."
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      alt: "A business owner reviewing paperwork and a laptop on a desk",
+      credit: "Photo: Unsplash"
+    },
+    source: "Financiora, December 28, 2026, reporting SBA fiscal 2026 totals and a Lumos analysis; Federal Reserve Bank of Kansas City, Small Business Lending Survey, Q3 2026, released December 17, 2026"
+  },
   {
     id: "markets-selloff-2026-11-20",
     dateISO: "2026-11-20",
