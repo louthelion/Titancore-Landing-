@@ -15,11 +15,85 @@
  * Nothing is scraped live and no article text is copied — briefings are
  * written in TitanCore's own words.
  *
- * Latest morning pass: December 29, 2026 — the three briefings dated
- * 2026-12-29 at the top of the array. New entries go at the TOP of the
+ * Latest morning pass: December 30, 2026 — the four briefings dated
+ * 2026-12-30 at the top of the array. New entries go at the TOP of the
  * array (newest first); older briefings stay below as the archive.
+ * Note: news-media.html also carries an inline "Economy at a Glance"
+ * section; that section is unchanged in this pass.
  */
 window.TITANCORE_MASTER_BRIEFING = [
+  {
+    id: "markets-close-2026-12-30",
+    dateISO: "2026-12-30",
+    dateLabel: "December 30, 2026",
+    desk: "Markets",
+    headline: "Stocks fall for a second day as tech and chips slide, and all eyes turn to the Fed minutes",
+    paragraphs: [
+      "U.S. stocks closed lower on Tuesday, December 29, 2026, for a second straight session. The S&P 500 fell 25.57 points, or 0.34 percent, to 7,393.40. The Nasdaq Composite dropped 154.30 points, or 0.61 percent, to 24,936.33, and the Dow Jones Industrial Average slipped 25.98 points, or 0.05 percent, to 50,455.94. The Russell 2000 fell 0.22 percent to 2,686.33, and roughly 58 percent of S&P 500 members ended the day lower, according to the Associated Press.",
+      "Chipmakers and Alphabet led the decline. Micron Technology fell about 4.5 percent, Advanced Micro Devices lost 1.5 percent, Intel fell 1.6 percent, Astera Labs gave up 5.3 percent and Nvidia fell 1.2 percent, as traders weighed a U.S. law further restricting China's access to advanced American chips, due to take effect Friday. Alphabet fell 1.6 percent after disclosing that an attacker had copied code from two of its Gemini artificial intelligence models in a breach on December 24 and 25, and Netflix fell 2.4 percent. The 10-year Treasury yield closed at about 5.06 to 5.07 percent — sources differ by a hundredth — after reaching 5.105 percent intraday, its highest since December 4, and a weak $44 billion seven-year note auction added to the pressure.",
+      "What it means in plain words: futures were muted early Wednesday, and the week's main event is still ahead — the Federal Reserve publishes the minutes of its December 8-9 meeting, at which it raised its benchmark rate to 4.00 to 4.25 percent, today at 2:00 p.m. ET, with markets pricing an 85 percent chance of another quarter-point increase in January. Thursday is the last trading day of 2026, and markets are closed Friday for New Year's Day. TitanCore reads two modest down days on thin holiday volume the same way it read Monday: note the yield above 5 percent, do not chase the headline."
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+      alt: "Market charts and figures on a screen",
+      credit: "Photo: Unsplash"
+    },
+    source: "Associated Press market report, December 29, 2026; Reuters market reports, December 29-30, 2026; PreMarket Daily, December 30, 2026"
+  },
+  {
+    id: "real-estate-home-prices-2026-12-30",
+    dateISO: "2026-12-30",
+    dateLabel: "December 30, 2026",
+    desk: "Real Estate",
+    headline: "Home prices rose 1.9 percent in a year to October, and one gauge fell 0.6 percent in the month",
+    paragraphs: [
+      "Two national home-price reports landed on the same morning, Tuesday, December 29, and they split. The S&P Cotality Case-Shiller U.S. National Home Price Index rose 1.9 percent from a year earlier in October, down from 2.1 percent in September; its 20-City Composite rose 2.4 percent over the year and its 10-City Composite rose 3.4 percent. The Federal Housing Finance Agency's House Price Index fell 0.6 percent from September to October on a seasonally adjusted basis, while rising 1.5 percent from a year earlier. FHFA also revised September's change up to 0.1 percent from 0.0 percent.",
+      "The two can both be right: Case-Shiller averages three months of closings and covers recorded sales broadly, while FHFA's flagship index covers only homes with mortgages bought or securitized by Fannie Mae or Freddie Mac. Regional gaps were wide — Chicago led Case-Shiller metros with a 6.5 percent annual gain, followed by New York at 5.3 percent and Miami at 4.7 percent, while Seattle fell 2.8 percent. S&P also noted that, with consumer inflation at 3.7 percent, inflation-adjusted home values have fallen for 17 straight months. Freddie Mac's latest weekly survey still puts the average 30-year fixed rate at 7.21 percent as of December 24, up from 6.18 percent a year earlier, with the next survey due Thursday, December 31.",
+      "What it means in plain words: prices are roughly flat to slightly up in name, and down after inflation, while the payment is set by a rate above 7 percent. That is the same working fact this desk reported yesterday, now with fresh October evidence behind it: in Orlando and across Florida, deals are made by running the math at today's rate and today's local price, not by waiting for either the national average or last year's rate to come back."
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=80",
+      alt: "A set of house keys beside a signed contract",
+      credit: "Photo: Unsplash"
+    },
+    source: "S&P Dow Jones Indices, S&P Cotality Case-Shiller release for October 2026, December 29, 2026; Federal Housing Finance Agency House Price Index for October 2026, December 29, 2026; Freddie Mac Primary Mortgage Market Survey, December 24, 2026"
+  },
+  {
+    id: "credit-bank-lending-slows-2026-12-30",
+    dateISO: "2026-12-30",
+    dateLabel: "December 30, 2026",
+    desk: "Credit & Business",
+    headline: "Bank lending to businesses kept growing in November, but more slowly",
+    paragraphs: [
+      "Commercial and industrial loans at U.S. commercial banks grew in November 2026 at a seasonally adjusted annual rate of 9.6 percent, down from 11.8 percent in October, according to Federal Reserve data published December 28. Total loans and leases grew at a 6.7 percent annual rate, down from 8.5 percent the previous month, while overall bank credit, which also includes securities, accelerated to 9.8 percent from 6.3 percent. Those are annualised rates — the pace that would result if one month's change continued for a year — not simple monthly changes.",
+      "Slower growth is not a decline: outstanding business loans did not fall, and credit kept expanding, just at a cooler pace than in October. The reading sits alongside the tighter picture this desk reported yesterday — the Kansas City Fed's survey showing standards tightening and borrower financials as the top reason for a denial — so the two reports together describe a door that is open and still watched carefully.",
+      "What it means in plain words: banks are still lending to businesses, and the pace eased for a month. One month is not a trend, and future releases will show whether November was a pause or a turn. For an owner preparing a file in the new year, nothing in this report changes the work: current, reconciled financials and a clear use for the funds remain what a lender reads first. That is preparation, not a promise — lenders make their own decisions on each application."
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      alt: "A business owner reviewing paperwork and a laptop on a desk",
+      credit: "Photo: Unsplash"
+    },
+    source: "Federal Reserve bank credit data for November 2026, published December 28, 2026, as reported December 29, 2026"
+  },
+  {
+    id: "insurance-family-money-saving-2026-12-30",
+    dateISO: "2026-12-30",
+    dateLabel: "December 30, 2026",
+    desk: "Insurance & Family Money",
+    headline: "Families spent more in November and saved 4.2 percent, while fewer expect to lean on credit in December",
+    paragraphs: [
+      "U.S. consumer spending rose 0.4 percent in November 2026 from October, and 0.3 percent after adjusting for inflation, according to the Bureau of Economic Analysis's first estimate for November, released December 23. Services accounted for $70.4 billion of the $89.2 billion increase in spending, measured at seasonally adjusted annual rates, and goods accounted for $18.8 billion. After-tax disposable income rose 0.3 percent, the PCE price index was 3.8 percent higher than a year earlier, and the personal saving rate was 4.2 percent of disposable income. The December figures are due January 28, 2027.",
+      "A separate household check points the same careful way. Thirty-six percent of Americans expected to rely on credit to cover at least some of their December expenses, down from 41 percent in November, according to NerdWallet's Consumer Financial Resilience Index as reported December 29. At the same time, 37 percent said they did not have sufficient cash for an unexpected $1,000 expense, only 40 percent of households earning under $50,000 could cover such an expense compared with 76 percent of those earning $100,000 or more, and the overall resilience index slipped slightly, from 60.9 in November to 60.8 in December. The survey was conducted before the Federal Reserve's December 9 rate increase.",
+      "What it means in plain words: spending is holding up, saving is thin, and the cushion against a surprise bill is uneven — thinnest for the lower-income families who can least absorb one. That cushion is exactly what family protection is for: an emergency fund for the small shocks, and life insurance in force for the largest one, so a single bad week does not become a debt spiral. No survey average describes any one household; the useful step is to check your own $1,000 answer honestly before the new year starts."
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80",
+      alt: "Paperwork and a calculator on a desk",
+      credit: "Photo: Unsplash"
+    },
+    source: "U.S. Bureau of Economic Analysis, Personal Income and Outlays for November 2026, released December 23, 2026; NerdWallet Consumer Financial Resilience Index, as reported by ACA International, December 29, 2026"
+  },
   {
     id: "markets-close-2026-12-29",
     dateISO: "2026-12-29",
