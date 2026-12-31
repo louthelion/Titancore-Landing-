@@ -15,13 +15,85 @@
  * Nothing is scraped live and no article text is copied — briefings are
  * written in TitanCore's own words.
  *
- * Latest morning pass: December 30, 2026 — the four briefings dated
- * 2026-12-30 at the top of the array. New entries go at the TOP of the
+ * Latest morning pass: December 31, 2026 — the four briefings dated
+ * 2026-12-31 at the top of the array. New entries go at the TOP of the
  * array (newest first); older briefings stay below as the archive.
  * Note: news-media.html also carries an inline "Economy at a Glance"
  * section; that section is unchanged in this pass.
  */
 window.TITANCORE_MASTER_BRIEFING = [
+  {
+    id: "markets-close-2026-12-31",
+    dateISO: "2026-12-31",
+    dateLabel: "December 31, 2026",
+    desk: "Markets",
+    headline: "Stocks fall for a third day, the Dow slips back below 50,000, and the year heads for its last session",
+    paragraphs: [
+      "U.S. stocks closed lower on Wednesday, December 30, 2026, for a third straight session. The S&P 500 fell 61.96 points, or 0.84 percent, to 7,331.44. The Nasdaq Composite dropped 206.51 points, or 0.83 percent, to 24,729.82, and the Dow Jones Industrial Average fell 493.43 points, or 0.98 percent, to 49,962.51 — its first close below 50,000 since December 22. The small-company Russell 2000 fell 1.53 percent to 2,645.17. The decline was broad: about 86 percent of S&P 500 stocks fell, up from 58 percent the day before, and all 11 sectors ended lower, according to the Associated Press.",
+      "Technology and chip shares again led the way down. Nvidia fell about 2.5 percent, Meta lost 2.3 percent, Alphabet fell 1.2 percent and Micron slid about 2 percent, ahead of Friday, when a U.S. law further restricting China's access to advanced American chips takes effect. Cybersecurity shares bucked the trend a day after Google disclosed that code for its Gemini models had been stolen: Okta rose 4.8 percent and CrowdStrike gained about 3.4 percent. Oil fell after U.S. crude inventories rose by about 5 million barrels in the week ended December 25, against expectations of a draw — Brent settled 2.62 percent lower at $87.03 a barrel and U.S. crude fell 3.26 percent to $76.36. The 10-year Treasury yield ended near 5.06 to 5.07 percent — sources differ by a hundredth, as they did yesterday. For the year to date the S&P 500 is still up 7.1 percent, the Nasdaq 6.4 percent and the Dow 4.0 percent.",
+      "What it means in plain words: most of Wednesday's selling came before the Federal Reserve released its December meeting minutes at 2:00 p.m. ET, and the minutes deepened the pullback only briefly — the next briefing on this page reads them in full. Today, Thursday, December 31, is the last trading day of 2026, and markets are closed Friday for New Year's Day. Three modest-to-firm down days on thin holiday volume, with yields still above 5 percent, are a weather report, not a verdict: TitanCore notes it and does not chase it."
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+      alt: "Market charts and figures on a screen",
+      credit: "Photo: Unsplash"
+    },
+    source: "Associated Press market report, December 30, 2026, as reported December 30-31, 2026; RYZM U.S. close report, December 30, 2026"
+  },
+  {
+    id: "fed-minutes-2026-12-31",
+    dateISO: "2026-12-31",
+    dateLabel: "December 31, 2026",
+    desk: "Markets",
+    headline: "Fed minutes show almost all officials seeing more hikes ahead after the unanimous December increase",
+    paragraphs: [
+      "The Federal Reserve published the minutes of its December 8-9 meeting on Wednesday, December 30, at 2:00 p.m. ET, and the signal is plain: almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate under their baseline outlooks. At that meeting the committee raised the range by a quarter point to 4.00 to 4.25 percent on a unanimous 12-0 vote, and all participants supported the move. Most participants assessed that progress on lowering inflation toward the committee's 2 percent goal had stalled, and a couple saw some merit in a half-point increase in December before backing the quarter-point move that passed.",
+      "The officials' own projections point the same way. The median projection for the policy rate at the end of 2027 rose to 4.6 percent, from 4.1 percent in September. Of the 18 officials who submitted projections, nine put the appropriate rate at a level implying two more quarter-point hikes by the end of 2027, eight implied three, and one implied two cuts — a projection, not a decision, and one that can change with new data. Markets, for their part, put the chance of another quarter-point increase at the next meeting, on January 26-27, 2027, at about 85 percent, up from 63 percent a month ago, according to CME data reported by the Associated Press.",
+      "What it means in plain words: there is little sign in these minutes of a quick turn toward cheaper money in early 2027. The same rate path that pressures share prices also feeds the costs households and businesses actually pay — mortgage rates, auto loans and variable credit lines all take their cue from it. For every company in this group, the working plan for January is the one this desk has carried all month: run the numbers at today's rates, not at the rates anyone hopes return, and let the January 26-27 meeting, not the minutes, be the next real decision point."
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+      alt: "Market charts and figures on a screen",
+      credit: "Photo: Unsplash"
+    },
+    source: "Federal Reserve, minutes of the Federal Open Market Committee meeting of December 8-9, 2026, released December 30, 2026; Associated Press and CME FedWatch reporting, December 30, 2026"
+  },
+  {
+    id: "real-estate-home-prices-2026-12-31",
+    dateISO: "2026-12-31",
+    dateLabel: "December 31, 2026",
+    desk: "Real Estate",
+    headline: "Year-end housing evidence: prices up 1.9 percent in a year, and the FHFA gauge fell 0.6 percent in October, its steepest drop since 2011",
+    paragraphs: [
+      "There is no newer national home-price report than the pair released on Tuesday, December 29, so those October figures are the evidence the housing market carries into the new year — and this desk is not dressing them up as fresher than they are. The S&P Cotality Case-Shiller U.S. National Home Price Index rose 1.9 percent from a year earlier in October, down from 2.1 percent in September; its 20-City Composite rose 2.4 percent over the year and its 10-City Composite rose 3.4 percent. The Federal Housing Finance Agency's House Price Index fell 0.6 percent from September to October on a seasonally adjusted basis — the steepest monthly decline in that purchase-only index since March 2011 — while rising 1.5 percent from a year earlier. FHFA also revised September's change up to 0.1 percent from 0.0 percent.",
+      "The two can both be right: Case-Shiller averages three months of closings and covers recorded sales broadly, while FHFA's flagship index covers only homes with mortgages bought or securitized by Fannie Mae or Freddie Mac. Regional gaps were wide — Chicago led Case-Shiller metros with a 6.5 percent annual gain, followed by New York at 5.3 percent and Miami at 4.7 percent, while Seattle fell 2.8 percent. S&P also noted that, with consumer inflation at 3.7 percent, inflation-adjusted home values have fallen for 17 straight months. Freddie Mac's latest weekly survey still puts the average 30-year fixed rate at 7.21 percent as of December 24, up from 6.18 percent a year earlier; its final survey of 2026 is due today, December 31, at noon ET, after this morning pass was written, and FHFA's November figures are due January 26, 2027.",
+      "What it means in plain words: prices are roughly flat to slightly up in name, down after inflation, and the payment is set by a rate above 7 percent. That is the working fact this desk has reported all week, now stated once more at year-end with its dates kept honest: in Orlando and across Florida, deals are made by running the math at today's rate and today's local price, not by waiting for either the national average or last year's rate to come back."
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=80",
+      alt: "A set of house keys beside a signed contract",
+      credit: "Photo: Unsplash"
+    },
+    source: "S&P Dow Jones Indices, S&P Cotality Case-Shiller release for October 2026, December 29, 2026; Federal Housing Finance Agency House Price Index for October 2026, December 29, 2026; Freddie Mac Primary Mortgage Market Survey, December 24, 2026"
+  },
+  {
+    id: "credit-small-business-lending-2026-12-31",
+    dateISO: "2026-12-31",
+    dateLabel: "December 31, 2026",
+    desk: "Credit & Business",
+    headline: "New small-business lending fell 10.2 percent in October, while defaults hit their lowest since December 2023",
+    paragraphs: [
+      "New small-business borrowing cooled sharply in October 2026, while the loans already on the books held up better than they have in nearly three years. Equifax's Small Business Lending Index, which measures the volume of new commercial loans and leases to small firms, fell 10.2 percent from September and was down 12 percent from a year earlier, according to the December edition of Equifax's Main Street Lending Report, reported December 30. Equifax noted that October's drop largely reversed an unusually strong September; on a three-month average, lending was down 3.3 percent from the prior month. At the same time, the Equifax default index, a 12-month rolling average, fell to 3.05 percent — 0.26 percentage point lower than a year ago and the lowest reading since December 2023 — with accounts 31 to 90 days past due at 1.68 percent and accounts 91 to 180 days past due at 0.72 percent.",
+      "The cost side is moving the other way. In the National Federation of Independent Business's November survey, a net 13 percent of owners said they paid a higher interest rate on their most recent loan, and the average rate on short-term loans rose to 8.9 percent, the highest reading since January; the NFIB Small Business Optimism Index fell to 95.2, its lowest since October 2024. Overseas, the picture differed: new bank loans to eurozone businesses totaled 31 billion euros in November, up from 17 billion euros in October, with lending for terms of five years or more jumping to 20 billion euros from 11 billion, according to European Central Bank figures reported December 30 by Dow Jones Newswires — even as the ECB's December move lifted its key rate to 2.75 percent. New lending to eurozone households fell to 16 billion euros from 20 billion.",
+      "What it means in plain words: in the U.S., fewer new loans are being written, lenders are choosier and rates are higher — yet the borrowers already on the books are keeping up with their payments at the best rate in nearly three years. That is a cooling trend, not a credit crunch, and it does not change the preparation work for an owner heading into 2027: current, reconciled financials, a clear use for the funds, and numbers run at today's rates. That is preparation, not a promise — lenders make their own decisions on each application."
+    ],
+    image: {
+      src: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      alt: "A business owner reviewing paperwork and a laptop on a desk",
+      credit: "Photo: Unsplash"
+    },
+    source: "Equifax Main Street Lending Report, December 2026 edition, as reported December 30, 2026; National Federation of Independent Business, Small Business Economic Trends for November 2026; European Central Bank monetary developments for November 2026, as reported by Dow Jones Newswires, December 30, 2026"
+  },
   {
     id: "markets-close-2026-12-30",
     dateISO: "2026-12-30",
